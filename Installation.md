@@ -13,7 +13,6 @@ Before you begin, ensure you have the following installed:
 
 To clone the repository to your local machine, open your terminal or command prompt and run the following command:
 
-```bash
 git clone [https://github.com/Rajshree1126/my-blog-practice.git](https://github.com/Rajshree1126/my-blog-practice.git)
 
 ## Getting Started
@@ -22,7 +21,6 @@ git clone [https://github.com/Rajshree1126/my-blog-practice.git](https://github.
 
 ## Navigate to the project directory:
 
-```bash
 cd my-blog-practice
 
 ## Now you can start contributing!
