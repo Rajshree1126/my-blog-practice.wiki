@@ -18,7 +18,7 @@ git clone [https://github.com/Rajshree1126/my-blog-practice.git](https://github.
 
 ## Getting Started
 
-Once you have cloned the repository, follow these steps to start working:
+** Once you have cloned the repository, follow these steps to start working:*
 
 ## Navigate to the project directory:
 
